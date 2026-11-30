@@ -61,11 +61,11 @@ T4（Colab）で約 126〜130 分。ノートブックは `notebooks/rag_exp032.
 
 学習データは公開データセットから機械的に作りました（このリポジトリには含めていません）。
 
-- JEMHopQA（https://github.com/aiishii/JEMHopQA）CC BY-SA 4.0
-- NIILC QA（https://github.com/mynlp/niilc-qa）CC BY-SA 4.0
-- JSQuAD / JGLUE（https://github.com/yahoojapan/JGLUE）CC BY-SA 4.0
-- JaQuAD（https://github.com/SkelterLabsInc/JaQuAD）CC BY-SA 3.0
-- cl-nagoya/auto-wiki-qa（https://huggingface.co/datasets/cl-nagoya/auto-wiki-qa）CC BY-SA 4.0
+- [JEMHopQA](https://github.com/aiishii/JEMHopQA)（CC BY-SA 4.0）
+- [NIILC QA](https://github.com/mynlp/niilc-qa)（CC BY-SA 4.0）
+- [JSQuAD / JGLUE](https://github.com/yahoojapan/JGLUE)（CC BY-SA 4.0）
+- [JaQuAD](https://github.com/SkelterLabsInc/JaQuAD)（CC BY-SA 3.0）
+- [cl-nagoya/auto-wiki-qa](https://huggingface.co/datasets/cl-nagoya/auto-wiki-qa)（CC BY-SA 4.0）
 - 配布の日本語 Wikipedia のチャンク：CC BY-SA 4.0
 
 検索・リランク：cl-nagoya/ruri-v3-310m、cl-nagoya/ruri-v3-reranker-310m（Apache-2.0）。生成：Qwen/Qwen3.5-0.8B（Apache-2.0）。
