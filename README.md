@@ -37,6 +37,8 @@ T4（Colab）で約 126〜130 分。ノートブックは `notebooks/rag_exp032.
 
 ## モデル（Hugging Face）
 
+最終構成で使った 5 つは、コレクション [LLM講座2 2026 最終課題（複数記事 RAG）](https://huggingface.co/collections/FujiwaraAyumu/llm2-2026-rag-6b0e0974eeab631e6ba0f5a4) にまとめています。
+
 | モデル | 役割 | 元のモデル |
 |---|---|---|
 | [FujiwaraAyumu/qwen3.5-0.8b-llm2026-sft-v4](https://huggingface.co/FujiwaraAyumu/qwen3.5-0.8b-llm2026-sft-v4) | 中間の対象の抜き出し（N）・ほかのモデルの元 | Qwen/Qwen3.5-0.8B |
