@@ -1,0 +1,29 @@
+# ---- 講座の配布物・講義資料（再配布しない）----
+課題ルール/
+参考資料/
+
+# ---- 作業用・下書き・取り下げたもの ----
+tmp/
+tmp_claude/
+プロンプト.txt
+CLAUDE.md
+
+# ---- ほかの参加者の名前・投稿を含む記録（公開しない）----
+docs/research/leaderboard_*.md
+docs/research/slack_notes_*.md
+
+# ---- Python・Jupyter ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- 秘密情報・提出物・データ・重み（念のため。リポジトリには置いていない）----
+.env
+*.env
+**/submission.json
+**/questions.json
+**/generation_inputs*
+*.safetensors
+*.pt
+*.bin
+*.npy
