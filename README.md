@@ -6,6 +6,10 @@
 - 回答の生成は配布ノートブックの生成・保存のセルをそのまま使い、検索の部分と、使う回答モデルだけを変えています
 - 運営の質問ファイル・提出ファイル・データ・モデルの重みは、このリポジトリに含みません
 
+## 開発レポート
+
+手法の全体像（使用モデル・処理の流れ・学習データの作り方・学習の設定・結果）は、[report/development_report.md](report/development_report.md) にまとめています（PDF 版：[report/development_report.pdf](report/development_report.pdf)）。
+
 ## 最終の構成（exp032）
 
 1. **1 回目の検索**：BM25（SudachiPy）＋ Ruri v3 の埋め込みを RRF で統合し、上位 200 件を Ruri v3 リランカーで並べ替え
@@ -50,6 +54,7 @@ T4（Colab）で約 126〜130 分。ノートブックは `notebooks/rag_exp032.
 |---|---|
 | `notebooks/` | 提出用のノートブック（`rag_expNNN.ipynb`。Colab の T4 で実行。出力は空）。最終は `rag_exp032.ipynb` |
 | `training/` | 学習データづくり・学習・手元の評価のノートブック（Colab で実行。出力は空） |
+| `report/` | 開発レポート（Markdown・PDF・図） |
 
 ノートブックは講座の配布ノートブックを元にしており、回答の生成・保存のセルは配布版のままです。配布ノートブックそのもの・データ・運営の質問ファイルは含めていません。
 
